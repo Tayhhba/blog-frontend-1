@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inkwave — Modern Blog</title>
+    <meta
+      name="description"
+      content="Inkwave is a modern blog for deep, thoughtful reads on design, development, and the future of the web."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-gradient"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">Inkwave</span>
+        </div>
+        <nav class="nav">
+          <a href="#featured">Featured</a>
+          <a href="#topics">Topics</a>
+          <a href="#latest">Latest</a>
+          <a href="#newsletter">Newsletter</a>
+        </nav>
+        <a href="#newsletter" class="btn btn-ghost">Subscribe</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow reveal-from-bottom">Modern stories for curious minds</p>
+            <h1 class="hero-title reveal-from-bottom delay-1">
+              Deep dives into the
+              <span class="gradient-text">craft of the web</span>
+            </h1>
+            <p class="hero-subtitle reveal-from-bottom delay-2">
+              Inkwave is a curated blog exploring design, development, and the ideas shaping
+              the internet — one thoughtful article at a time.
+            </p>
+            <div class="hero-actions reveal-from-bottom delay-3">
+              <a href="#featured" class="btn btn-primary">Start reading</a>
+              <button class="btn btn-ghost hero-secondary" data-scroll-target="#latest">
+                Browse latest posts
+              </button>
+            </div>
+            <div class="hero-meta reveal-from-bottom delay-4">
+              <div>
+                <span class="meta-label">New essays</span>
+                <span class="meta-value">Every Tuesday & Friday</span>
+              </div>
+              <div>
+                <span class="meta-label">Reading time</span>
+                <span class="meta-value">5–12 minutes</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card hero-card-main float-up">
+              <div class="hero-card-tag">Featured essay</div>
+              <h2>Designing for deep focus in a distracted web</h2>
+              <p>
+                A practical guide to crafting digital spaces that invite calm, intention, and
+                meaningful reading.
+              </p>
+              <div class="hero-card-meta">
+                <span>12 min read</span>
+                <span>·</span>
+                <span>UX, Psychology</span>
+              </div>
+            </div>
+            <div class="hero-orbit hero-orbit-1"></div>
+            <div class="hero-orbit hero-orbit-2"></div>
+            <div class="hero-orbit hero-orbit-3"></div>
+            <div class="hero-pill hero-pill-1">No ads. Just ideas.</div>
+            <div class="hero-pill hero-pill-2">Over 10k readers</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured posts -->
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Editor’s picks</p>
+            <h2>Featured reads</h2>
+            <p class="section-subtitle">
+              Hand-picked essays to dive into the most-loved stories from the Inkwave archive.
+            </p>
+          </div>
+          <div class="grid grid-3 featured-grid">
+            <article class="card post-card" data-tilt>
+              <div class="post-tag">Design Systems</div>
+              <h3>Beyond components: designing systems that age gracefully</h3>
+              <p>
+                Why the most resilient design systems prioritize language, principles, and
+                tooling over pixel-perfect libraries.
+              </p>
+              <div class="post-meta">
+                <span>8 min read</span>
+                <span>·</span>
+                <span>By Alex Rivers</span>
+              </div>
+            </article>
+            <article class="card post-card" data-tilt>
+              <div class="post-tag post-tag-alt">Engineering</div>
+              <h3>The quiet power of boring tech stacks</h3>
+              <p>
+                A love letter to predictable tools, stable APIs, and choosing pragmatism over
+                shiny new frameworks.
+              </p>
+              <div class="post-meta">
+                <span>7 min read</span>
+                <span>·</span>
+                <span>By Lina Zhao</span>
+              </div>
+            </article>
+            <article class="card post-card" data-tilt>
+              <div class="post-tag">Creative Process</div>
+              <h3>Building a sustainable writing habit as a developer</h3>
+              <p>
+                How to turn scattered notes and half-finished drafts into a consistent writing
+                practice that compounds over time.
+              </p>
+              <div class="post-meta">
+                <span>10 min read</span>
+                <span>·</span>
+                <span>By Maya Ortiz</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topics -->
+      <section class="section section-alt" id="topics">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">What we write about</p>
+            <h2>Explore by topic</h2>
+          </div>
+          <div class="topics-layout">
+            <div class="topics-copy reveal-from-left">
+              <p>
+                Inkwave blends practical guides with long-form essays across design, engineering,
+                and creative life on the internet.
+              </p>
+              <ul class="topics-list">
+                <li>Interface and product design</li>
+                <li>Front-end architecture & performance</li>
+                <li>Writing, creativity, and independent work</li>
+                <li>Tools and workflows for focus</li>
+              </ul>
+            </div>
+            <div class="grid grid-3 topics-grid">
+              <div class="topic-card card small" data-tilt>
+                <span class="topic-icon">✨</span>
+                <h3>Design</h3>
+                <p>Interface patterns, systems thinking, and visual craft.</p>
+              </div>
+              <div class="topic-card card small" data-tilt>
+                <span class="topic-icon">⚙️</span>
+                <h3>Engineering</h3>
+                <p>Maintainable front-ends, performance, and developer experience.</p>
+              </div>
+              <div class="topic-card card small" data-tilt>
+                <span class="topic-icon">✍️</span>
+                <h3>Process</h3>
+                <p>Habits, workflows, and building work that lasts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest posts -->
+      <section class="section" id="latest">
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">Fresh from the blog</p>
+              <h2>Latest posts</h2>
+            </div>
+            <button class="btn btn-ghost small">View full archive</button>
+          </div>
+
+          <div class="latest-list">
+            <article class="latest-item reveal-from-bottom">
+              <div class="badge">New</div>
+              <div class="latest-content">
+                <h3>Designing onboarding flows that respect your users’ time</h3>
+                <p>
+                  Rethinking activation, empty states, and progressive disclosure for products that
+                  feel respectful — not extractive.
+                </p>
+                <div class="latest-meta">
+                  <span>6 min read</span>
+                  <span>·</span>
+                  <span>Product, UX</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="latest-item reveal-from-bottom delay-1">
+              <div class="badge badge-soft">Trending</div>
+              <div class="latest-content">
+                <h3>CSS for people who like clean mental models</h3>
+                <p>
+                  A pragmatic approach to modern CSS — from cascade layers to container queries —
+                  without the overwhelm.
+                </p>
+                <div class="latest-meta">
+                  <span>9 min read</span>
+                  <span>·</span>
+                  <span>CSS, Front-end</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="latest-item reveal-from-bottom delay-2">
+              <div class="badge badge-outline">Essay</div>
+              <div class="latest-content">
+                <h3>The internet is fast, your thinking doesn’t have to be</h3>
+                <p>
+                  Slowing down, embracing long-form reading, and building a healthier relationship
+                  with content.
+                </p>
+                <div class="latest-meta">
+                  <span>11 min read</span>
+                  <span>·</span>
+                  <span>Culture, Creativity</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="section section-accent" id="newsletter">
+        <div class="container newsletter">
+          <div class="newsletter-copy">
+            <p class="eyebrow">Stay in the loop</p>
+            <h2>Get the best stories in your inbox</h2>
+            <p>
+              A short, thoughtful email twice a week — no spam, no noise, just the latest essays and
+              curated links worth your attention.
+            </p>
+            <ul class="newsletter-points">
+              <li>Carefully written, not auto-generated</li>
+              <li>No trackers or creepy pixels</li>
+              <li>Unsubscribe in a single click</li>
+            </ul>
+          </div>
+          <form class="newsletter-form" autocomplete="off">
+            <div class="floating-label">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder=" "
+              />
+              <label for="email">Email address</label>
+            </div>
+            <button type="submit" class="btn btn-primary wide">
+              Join the newsletter
+              <span class="btn-pulse"></span>
+            </button>
+            <p class="form-note">No spam. Cancel anytime.</p>
+            <p class="form-success" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="logo footer-logo">
+            <span class="logo-mark">✦</span>
+            <span class="logo-text">Inkwave</span>
+          </div>
+          <p>Words for people who care about the craft of the web.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="#topics">Topics</a>
+          <a href="#newsletter">Newsletter</a>
+        </div>
+        <p class="footer-meta">© <span id="year"></span> Inkwave. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
